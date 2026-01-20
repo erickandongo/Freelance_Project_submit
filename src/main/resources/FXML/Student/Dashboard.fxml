@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<ScrollPane prefHeight="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.freelance.Controllers.Student.DashboardController">
+    <AnchorPane prefHeight="750.0" prefWidth="840.0" styleClass="Dashboard" stylesheets="@../../Styles/Dashboard.css">
+        <Text layoutX="34.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Student Dashboard" AnchorPane.leftAnchor="35.0" AnchorPane.topAnchor="20.0">
+            <font>
+              <Font name="Segoe UI" size="15.0" />
+            </font>
+        </Text>
+        <Text fill="#615f5f" layoutX="31.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Manage your gigs and profile" AnchorPane.leftAnchor="35.0" AnchorPane.topAnchor="40.0">
+            <font>
+              <Font size="13.0" />
+            </font>
+        </Text>
+        <HBox layoutX="68.0" layoutY="100.0" prefHeight="100.0" prefWidth="665.0" styleClass="Cards" AnchorPane.bottomAnchor="550.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="76.0">
+            <VBox prefHeight="200.0" prefWidth="185.0" styleClass="ActiveGigCard">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="active_gig_lbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="1" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Active Gigs" />
+            </VBox>
+            <VBox layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="WatchingGigCard">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="watching_gig_label" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="2" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Watching" />
+            </VBox>
+            <VBox layoutX="110.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="CompletedGigCard">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="completed_gig_lbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="12" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Completed" />
+            </VBox>
+            <VBox layoutX="210.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="EarnedCard">
+                <HBox.margin>
+                    <Insets />
+                </HBox.margin>
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="amt_earned_lbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="CFA FRANCS 3,200" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Total Earned" />
+            </VBox>
+        </HBox>
+        <VBox layoutX="30.0" layoutY="214.0" prefHeight="200.0" prefWidth="490.0" AnchorPane.bottomAnchor="336.0" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="214.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" styleClass="ActiveGigHeader">
+                <padding>
+                    <Insets left="18.0" />
+                </padding>
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Active Gigs">
+                    <font>
+                        <Font name="Segoe UI" size="15.0" />
+                    </font>
+                </Text>
+            </HBox>
+            <ListView fx:id="active_gig_listview" prefHeight="200.0" prefWidth="200.0" styleClass="ActiveGigListView" />
+        </VBox>
+        <VBox layoutX="40.0" layoutY="466.0" prefHeight="200.0" prefWidth="490.0" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="440.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" styleClass="ActiveGigHeader">
+                <padding>
+                    <Insets left="18.0" />
+                </padding>
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Watched Gigs">
+                    <font>
+                        <Font name="Segoe UI" size="16.0" />
+                    </font>
+                </Text>
+            </HBox>
+            <ListView fx:id="watched_gig_listview" prefHeight="200.0" prefWidth="200.0" styleClass="ActiveGigListView" />
+        </VBox>
+        <VBox layoutX="596.0" layoutY="218.0" prefHeight="301.0" prefWidth="272.0" AnchorPane.rightAnchor="27.0" AnchorPane.topAnchor="214.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="58.0" prefWidth="172.0" styleClass="ActiveGigHeader">
+                <padding>
+                    <Insets left="10.0" />
+                </padding>
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Skill Profile">
+                    <font>
+                        <Font name="Segoe UI" size="16.0" />
+                    </font>
+                </Text>
+            </HBox>
+            <VBox prefHeight="233.0" prefWidth="172.0" styleClass="ActiveGigListView">
+                <VBox prefHeight="102.0" prefWidth="168.0" spacing="4.0">
+                    <padding>
+                        <Insets left="10.0" top="10.0" />
+                    </padding>
+                    <Label text="Rating" textFill="#99a1af" />
+                    <Label fx:id="ratings_lbl" layoutX="10.0" layoutY="10.0" text="4.8 / 5.0" />
+                    <Label layoutX="10.0" layoutY="27.0" text="Completion Rate" textFill="#99a1af" />
+                    <Label fx:id="completion_rate_lbl" layoutX="10.0" layoutY="44.0" text="95%" />
+                    <Label layoutX="10.0" layoutY="61.0" text="Skills" textFill="#99a1af" />
+                </VBox>
+                <FlowPane fx:id="skills_flowpane" hgap="10.0" prefHeight="132.0" prefWidth="172.0" vgap="10.0">
+                    <padding>
+                        <Insets left="10.0" top="5.0" />
+                    </padding>
+                    <VBox.margin>
+                        <Insets />
+                    </VBox.margin>
+                    <TextField prefHeight="25.0" prefWidth="53.0" text="React" />
+                    <TextField layoutX="10.0" layoutY="10.0" prefHeight="25.0" prefWidth="53.0" text="Node.js" />
+                    <TextField layoutX="63.0" layoutY="10.0" prefHeight="25.0" prefWidth="74.0" text="Mongo DB" />
+                    <TextField layoutX="116.0" layoutY="10.0" prefHeight="25.0" prefWidth="71.0" text="TypeScript" />
+                    <TextField layoutX="84.0" layoutY="35.0" prefHeight="25.0" prefWidth="59.0" text="Python" />
+                    <TextField layoutX="10.0" layoutY="60.0" prefHeight="25.0" prefWidth="99.0" text="Data Analysis" />
+                </FlowPane>
+                <Button alignment="CENTER" mnemonicParsing="false" prefHeight="25.0" prefWidth="247.0" styleClass="ProfileButton" text="Edit Profile">
+                    <VBox.margin>
+                        <Insets bottom="10.0" left="10.0" top="16.0" />
+                    </VBox.margin>
+                </Button>
+            </VBox>
+        </VBox>
+        <VBox layoutX="559.0" layoutY="528.0" prefHeight="173.0" prefWidth="269.0" AnchorPane.rightAnchor="27.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="65.0" prefWidth="168.0" styleClass="ActiveGigHeader">
+                <Label text="This Month">
+                    <font>
+                        <Font name="Segoe UI" size="16.0" />
+                    </font>
+                </Label>
+            </HBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" styleClass="ActiveGigListView">
+                <HBox alignment="CENTER_LEFT" prefHeight="55.0" prefWidth="168.0">
+                    <opaqueInsets>
+                        <Insets />
+                    </opaqueInsets>
+                    <Label alignment="CENTER" text="Gigs Completed ">
+                        <font>
+                            <Font name="Segoe UI" size="14.0" />
+                        </font>
+                        <padding>
+                            <Insets left="10.0" />
+                        </padding>
+                    </Label>
+                    <Label fx:id="monthly_gig_lbl" layoutX="10.0" layoutY="10.0" text="3">
+                        <font>
+                            <Font size="14.0" />
+                        </font>
+                        <HBox.margin>
+                            <Insets left="130.0" />
+                        </HBox.margin>
+                    </Label>
+                </HBox>
+                <HBox alignment="CENTER_LEFT" prefHeight="55.0" prefWidth="168.0">
+                    <Label prefHeight="20.0" prefWidth="158.0" text="Earned">
+                        <padding>
+                            <Insets left="10.0" />
+                        </padding>
+                        <font>
+                            <Font size="14.0" />
+                        </font>
+                    </Label>
+                    <Label fx:id="earned_monthly_lbl" layoutX="10.0" layoutY="10.0" prefHeight="20.0" prefWidth="192.0" text="CFA FRANCS 4000">
+                        <HBox.margin>
+                            <Insets left="50.0" />
+                        </HBox.margin>
+                        <font>
+                            <Font size="14.0" />
+                        </font>
+                    </Label>
+                </HBox>
+                <HBox alignment="CENTER_LEFT" prefHeight="55.0" prefWidth="168.0">
+                    <Label text="Avg Rating">
+                        <padding>
+                            <Insets left="10.0" />
+                        </padding>
+                        <font>
+                            <Font size="14.0" />
+                        </font>
+                    </Label>
+                    <Label fx:id="month_avg_rating_lbl" layoutX="10.0" layoutY="10.0" text="4.9">
+                        <font>
+                            <Font name="Segoe UI" size="14.0" />
+                        </font>
+                        <HBox.margin>
+                            <Insets left="155.0" />
+                        </HBox.margin>
+                    </Label>
+                </HBox>
+            </VBox>
+        </VBox>
+      <Button fx:id="browse_gig_btn" layoutX="500.0" layoutY="20.0" mnemonicParsing="false" onAction="#onGig" styleClass="BrowseButton" text="Browse Gigs" textFill="WHITE" AnchorPane.rightAnchor="35.0" AnchorPane.topAnchor="20.0">
+         <graphic>
+             <ImageView fitHeight="29.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+                 <Image url="@../../Images/search_icon.png" />
+             </ImageView>
+         </graphic>
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+    </AnchorPane>
+</ScrollPane>

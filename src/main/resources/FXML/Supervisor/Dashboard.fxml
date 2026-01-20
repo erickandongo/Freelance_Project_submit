@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<ScrollPane prefHeight="600.0" stylesheets="@../../Styles/Supervisor_Dashboard.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.freelance.Controllers.Supervisor.DashboardController">
+    <AnchorPane prefHeight="770.0" prefWidth="840.0" styleClass="Dashboard" stylesheets="@../../Styles/Dashboard.css">
+        <Text layoutX="34.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Supervisor Dashboard" AnchorPane.leftAnchor="35.0" AnchorPane.topAnchor="20.0">
+            <font>
+                <Font name="Segoe UI" size="15.0" />
+            </font>
+        </Text>
+        <Text fill="#615f5f" layoutX="31.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Review and approve gigs and deliverables" AnchorPane.leftAnchor="35.0" AnchorPane.topAnchor="40.0">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Text>
+        <HBox layoutX="68.0" layoutY="100.0" prefHeight="100.0" prefWidth="780.0" styleClass="Cards" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="76.0">
+            <VBox prefHeight="200.0" prefWidth="185.0" styleClass="GigsPendingApprovalCard">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="gig_pending_approval_lbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="0" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Gigs Pending Approval" />
+            </VBox>
+            <VBox layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="DeliverablesToReview">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="deliverable_to_review_label" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="0" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Deliverables to Review" />
+            </VBox>
+            <VBox layoutX="110.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="ActiveGigCard">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="active_gig_lbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="0" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Active Gigs" />
+            </VBox>
+            <VBox layoutX="210.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="TotalApprovedCard">
+                <HBox.margin>
+                    <Insets />
+                </HBox.margin>
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="total_approved_lbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="0" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Total Approved " />
+            </VBox>
+        </HBox>
+        <VBox layoutX="30.0" layoutY="265.0" prefHeight="200.0" prefWidth="490.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="214.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" styleClass="ActiveGigHeader">
+                <padding>
+                    <Insets left="18.0" />
+                </padding>
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Gigs Awaiting Approval">
+                    <font>
+                        <Font name="Segoe UI" size="15.0" />
+                    </font>
+                </Text>
+            </HBox>
+            <ListView fx:id="gigs_awaiting_approval_listview" prefHeight="200.0" prefWidth="200.0" styleClass="ActiveGigListView" />
+        </VBox>
+        <VBox layoutX="30.0" layoutY="428.0" prefHeight="200.0" prefWidth="490.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="430.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" styleClass="ActiveGigHeader">
+                <padding>
+                    <Insets left="18.0" />
+                </padding>
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Deliverables Awaiting Review">
+                    <font>
+                        <Font name="Segoe UI" size="16.0" />
+                    </font>
+                </Text>
+            </HBox>
+            <ListView fx:id="deliverable_awaiting_review_listview" prefHeight="200.0" prefWidth="200.0" styleClass="ActiveGigListView" />
+        </VBox>
+        <HBox layoutX="32.0" layoutY="657.0" prefHeight="73.0" prefWidth="780.0" styleClass="BottomCard" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="650.0">
+            <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="250.0" styleClass="BottomStatsCard">
+                <opaqueInsets>
+                    <Insets />
+                </opaqueInsets>
+                <HBox.margin>
+                    <Insets />
+                </HBox.margin>
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="This Week">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets left="10.0" />
+                    </VBox.margin>
+                </Text>
+                <Label fx:id="approved_gigs_and_deliverable_reviewed_label" text="5 gigs approved • 12 deliverables reviewed">
+                    <VBox.margin>
+                        <Insets left="10.0" />
+                    </VBox.margin>
+                </Label>
+            </VBox>
+            <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="250.0" styleClass="BottomStatsCard">
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Average Review Time">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets left="15.0" />
+                    </VBox.margin>
+                </Text>
+                <Label fx:id="average_review_time_lbl" text="1.5 hours">
+                    <VBox.margin>
+                        <Insets left="15.0" />
+                    </VBox.margin>
+                </Label>
+            </VBox>
+            <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="250.0" styleClass="BottomStatsCard">
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Revision Rate">
+                    <VBox.margin>
+                        <Insets left="15.0" />
+                    </VBox.margin>
+                </Text>
+                <Label fx:id="revision_rate_lbl" text="18% of deliverables">
+                    <VBox.margin>
+                        <Insets left="15.0" />
+                    </VBox.margin>
+                </Label>
+            </VBox>
+        </HBox>
+    </AnchorPane>
+</ScrollPane>

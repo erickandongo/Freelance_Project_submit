@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<ScrollPane prefHeight="600.0" stylesheets="@../../Styles/Admin_Dashboard.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.freelance.Controllers.Admin.DashboardController">
+    <AnchorPane prefHeight="750.0" prefWidth="840.0" styleClass="Dashboard" stylesheets="@../../Styles/Dashboard.css">
+        <Text layoutX="34.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Admin Dashboard" AnchorPane.leftAnchor="35.0" AnchorPane.topAnchor="20.0">
+            <font>
+                <Font name="Segoe UI" size="15.0" />
+            </font>
+        </Text>
+        <Text fill="#615f5f" layoutX="31.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="System management and oversight " AnchorPane.leftAnchor="35.0" AnchorPane.topAnchor="40.0">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Text>
+        <HBox layoutX="68.0" layoutY="100.0" prefHeight="100.0" prefWidth="665.0" styleClass="Cards" AnchorPane.bottomAnchor="550.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="76.0">
+            <VBox prefHeight="200.0" prefWidth="185.0" styleClass="TotalUserCard" stylesheets="@../../Styles/Admin_Dashboard.css">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="totalUserlbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="0" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Total Users" />
+            </VBox>
+            <VBox layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="ActiveGigsCard" stylesheets="@../../Styles/Admin_Dashboard.css">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="activeGiglbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="0" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Active Gigs" />
+            </VBox>
+            <VBox layoutX="110.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="OpenDisputesCard">
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="openDisputeslbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="0" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Open Disputes" />
+            </VBox>
+            <VBox layoutX="210.0" layoutY="10.0" prefHeight="200.0" prefWidth="185.0" styleClass="TotalVolumeCard">
+                <HBox.margin>
+                    <Insets />
+                </HBox.margin>
+                <padding>
+                    <Insets left="12.0" top="18.0" />
+                </padding>
+                <Text fx:id="totallbl" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="CFA FRANCS 0" />
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="CardsText" text="Total Volume" />
+            </VBox>
+        </HBox>
+        <VBox layoutX="30.0" layoutY="289.0" prefHeight="200.0" prefWidth="490.0" AnchorPane.bottomAnchor="261.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="289.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" styleClass="ActiveGigHeader">
+                <padding>
+                    <Insets left="18.0" />
+                </padding>
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="All Users">
+                    <font>
+                        <Font name="Segoe UI" size="15.0" />
+                    </font>
+                </Text>
+            </HBox>
+         <TableView fx:id="tableView" prefHeight="200.0" prefWidth="200.0" styleClass="TableView">
+           <columns>
+             <TableColumn prefWidth="150.0" text="Name" />
+             <TableColumn prefWidth="100.0" text="Role" />
+               <TableColumn prefWidth="220.0" text="Email" />
+               <TableColumn prefWidth="100.0" text="Status" />
+               <TableColumn prefWidth="110.0" text="Metrics" />
+               <TableColumn prefWidth="100.0" text="Actions" />
+           </columns>
+         </TableView>
+        </VBox>
+        <HBox alignment="CENTER_LEFT" layoutX="38.0" layoutY="439.0" prefHeight="54.0" prefWidth="465.0" styleClass="middleHeader" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="214.0">
+            <Button fx:id="userManagementbtn" mnemonicParsing="false" styleClass="Buttons" text="User Management">
+                <graphic>
+                    <ImageView fitHeight="21.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                        <Image url="@../../Images/profiles.png" />
+                    </ImageView>
+                </graphic>
+                <HBox.margin>
+                    <Insets left="15.0" />
+                </HBox.margin>
+            </Button>
+            <Button fx:id="disputesbtn" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" styleClass="Buttons" text="Disputes">
+                <graphic>
+                    <ImageView fitHeight="21.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                        <Image url="@../../Images/warning.png" />
+                    </ImageView>
+                </graphic>
+            </Button>
+            <Button fx:id="cancelationbtn" layoutX="178.0" layoutY="10.0" mnemonicParsing="false" styleClass="Buttons" text="Cancelation Logs">
+                <graphic>
+                    <ImageView fitHeight="21.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                        <Image url="@../../Images/chart.png" />
+                    </ImageView>
+                </graphic>
+            </Button>
+        </HBox>
+    </AnchorPane>
+</ScrollPane>

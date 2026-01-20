@@ -1,0 +1,68 @@
+.LoginContainer{
+    -fx-background-color: linear-gradient(to bottom, #e6e7ff, #f8e7f8);
+    -fx-alignment: center;
+}
+
+.ContentContainer{
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16;
+    -fx-border-color: #b6bdf8;
+    -fx-border-width: 2.5;
+    -fx-border-radius: 16;
+    -fx-spacing: 30em;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 20, 0.3, 0, 4);
+}
+
+.Circle{
+    -fx-fill: linear-gradient(to bottom, #7b59ff, #9f4eff);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 20, 0.3, 0, 4);
+}
+
+.Label{
+    -fx-font-size: 1.1em;
+}
+
+.input_field {
+    -fx-background-color: #FFFFFF;
+    -fx-pref-height: 35;
+    -fx-pref-width: 270;
+    -fx-font-size: 1.2em;
+    -fx-border-color: #b6bdf8;
+    -fx-border-width: 2.5;
+    -fx-border-radius: 5;
+}
+
+.account_selector{
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #b6bdf8;
+    -fx-border-width: 2.5;
+    -fx-border-radius: 5;
+    -fx-pref-height: 35;
+    -fx-pref-width: 270;
+}
+
+
+.account_selector .arrow{
+    -fx-background-color: #132A13;
+}
+
+.ContentContainerButton{
+    -fx-background-color: linear-gradient(to bottom, #7b59ff, #9f4eff);
+    -fx-text-fill: #FFFFFF;
+    -fx-pref-width: 270;
+    -fx-pref-height: 35;
+    -fx-font-size: 1.2em;
+}
+
+.ContentContainerButton:hover{
+    -fx-cursor: hand;
+}
+
+.ContentContainerLink{
+    -fx-text-fill: #7b59ff;
+    -fx-font-size: 1em;
+}
+
+.error_lbl{
+    -fx-text-fill: #FF0000;
+}

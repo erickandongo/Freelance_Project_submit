@@ -1,0 +1,77 @@
+.Dashboard{
+    -fx-background-color: linear-gradient(to bottom, #e6e7ff, #f8e7f8);
+}
+
+/* First Segment */
+
+
+.TextField{
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 1.2em;
+}
+
+.Cards{
+    -fx-background-color: #f4f4ff;
+    -fx-spacing: 15;
+}
+
+.GigsPendingApprovalCard{
+    -fx-background-color: #00b09e;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #00786f;
+}
+
+.CardsText {
+    -fx-font-size: 1.3em;
+    -fx-fill: #FFFFFF;
+}
+
+.DeliverablesToReview{
+    -fx-background-color: #1c6aff;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #1447e6;
+}
+
+.ActiveGigCard{
+    -fx-background-color: #863bff;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #863bff;
+}
+
+.TotalApprovedCard{
+    -fx-background-color: #00a66f;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #007a55;
+}
+
+/* Second Segment */
+.ActiveGigHeader{
+    -fx-background-color: #f4f4ff;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+
+}
+.ActiveGigListView{
+    -fx-background-color: #FFFFFF;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+}
+
+.BottomCard{
+    -fx-spacing: 1.5em;
+}
+
+.BottomStatsCard{
+    -fx-background-color: #f4f4ff;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+}

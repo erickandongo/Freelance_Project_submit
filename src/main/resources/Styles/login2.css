@@ -1,0 +1,9 @@
+
+.gradient-text {
+    -fx-fill: linear-gradient(to right, #4f46e5, #9333ea);
+}
+.gradient-button {
+    -fx-background-color: linear-gradient(to right, #4f46e5, #9333ea);
+    -fx-text-fill: white;          /* ensures text is readable */
+    -fx-background-radius: 8;      /* optional: rounded corners */
+}

@@ -1,0 +1,57 @@
+.Header{
+    -fx-background-color: #FFFFFF;
+}
+
+/* Top Layer */
+
+.TopBar{
+    -fx-background-color: linear-gradient(to right, #7b59ff, #9f4eff);
+    -fx-border-width: 0 0 1.5 0; /* top right bottom left */
+    -fx-border-color: #432dd5;
+}
+
+.TitleSection{
+    -fx-spacing: 7;
+    -fx-font-size: 1.2em;
+    -fx-alignment: center-left;
+    -fx-font-weight: bold;
+}
+
+.ButtonSection{
+    -fx-spacing: 15;
+    -fx-background-color: transparent;
+    -fx-alignment: center-right;
+}
+
+.ButtonStyle{
+    -fx-background-color: transparent;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 5;
+    -fx-border-color: #bd88ed;
+    -fx-font-size: 1.1em;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Bottom Layer */
+
+.BottomBar{
+    -fx-background-color: #FFFFFF;
+    -fx-border-width: 0 0 1.5 0; /* top right bottom left */
+    -fx-border-color: #c2c2c2;
+}
+
+.BottomSection{
+    -fx-background-color: transparent;
+    -fx-alignment: center-left;
+    -fx-spacing: 10;
+}
+
+.BottomButton{
+    -fx-background-color: transparent;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 5;
+    -fx-border-color: #c2c2c2;
+    -fx-font-size: 1.1em;
+    -fx-text-fill: #000000;
+    -fx-alignment: center-left;
+}

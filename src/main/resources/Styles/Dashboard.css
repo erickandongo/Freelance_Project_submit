@@ -1,0 +1,84 @@
+.Dashboard{
+    -fx-background-color: #f4f4ff;
+}
+
+/* First Segment */
+
+.BrowseButton{
+    -fx-background-color: linear-gradient(to right, #9e1cf0, #e00080);
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #8200db;
+    -fx-spacing: 10;
+    -fx-alignment: center;
+}
+
+.TextField{
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 1.2em;
+}
+
+.Cards{
+    -fx-background-color: #f4f4ff;
+    -fx-spacing: 15;
+}
+
+.ActiveGigCard{
+    -fx-background-color: #a230ff;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #8200db;
+}
+
+.CardsText {
+    -fx-font-size: 1.3em;
+    -fx-fill: #FFFFFF;
+}
+
+.WatchingGigCard{
+    -fx-background-color: #00aace;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #007595;
+}
+
+.CompletedGigCard{
+    -fx-background-color: #00b075;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #007a55;
+}
+
+.EarnedCard{
+    -fx-background-color: #ef1c89;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #c6005c;
+}
+
+/* Second Segment */
+.ActiveGigHeader{
+    -fx-background-color: #f4f4ff;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+
+}
+.ActiveGigListView{
+    -fx-background-color: #FFFFFF;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+}
+
+.ProfileButton{
+    -fx-background-color: #FFFFFF;
+    -fx-border-radius: 4;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+    -fx-font-size: 1.2em;
+}

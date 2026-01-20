@@ -1,0 +1,52 @@
+/* Gig Window*/
+.Container{
+    -fx-background-color: #f4f4ff;
+}
+
+/* General text */
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #806276;
+}
+
+/* Search Container */
+.searchAndFilterBox{
+    -fx-border-color: #99a1af;
+    -fx-border-width: 1.5;
+    -fx-background-color: #FFFFFF;
+}
+
+.searchField{
+    -fx-border-color: #99a1af;
+    -fx-border-width: 1.5;
+    -fx-background-color: #FFFFFF;
+}
+
+.searchLabel{
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+}
+
+.searchButton{
+    -fx-background-color: #4a5565;
+    -fx-border-color: #000000;
+    -fx-border-width: 1.5;
+}
+
+.filterChoiceBox{
+    -fx-border-color: #99a1af;
+    -fx-border-width: 1.5;
+    -fx-background-color: #FFFFFF;
+}
+
+/* Pagination Control */
+.pagingControlBox{
+    -fx-background-color: transparent;
+}
+
+.pagingControlButton{
+    -fx-alignment: center;
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #99a1af;
+    -fx-border-width: 1.5;
+}

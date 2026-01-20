@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefWidth="1280.0"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.freelance.Controllers.Company.PreviewValidationController">
+
+    <top>
+        <Pane prefHeight="55.0" style="-fx-background-color: #5a37f6;">
+            <children>
+                <Label layoutX="21" layoutY="16" text="Client Portal" textFill="WHITE">
+                    <font>
+                        <Font size="23"/>
+                    </font>
+                </Label>
+            </children>
+        </Pane>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true">
+            <content>
+                <VBox spacing="20" padding="20">
+
+                    <Label text="Preview Validation">
+                        <font><Font size="20"/></font>
+                    </Label>
+
+                    <TextArea fx:id="revisionTextArea"
+                              promptText="Describe what needs to be changed or improved"
+                              wrapText="true"
+                              prefHeight="150"/>
+
+                    <HBox spacing="15">
+                        <Button fx:id="submitRevisionButton"
+                                text="Submit Revision Request"
+                                style="-fx-background-color: #d08700; -fx-text-fill: white;"
+                                prefHeight="45"/>
+
+                        <Button fx:id="approveAndPayButton"
+                                text="Approve and Pay Second Installment"
+                                style="-fx-background-color: #00a63e; -fx-text-fill: white;"
+                                prefHeight="45"/>
+                    </HBox>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <Pane prefHeight="36" style="-fx-background-color: #6733f7;">
+            <children>
+                <Circle layoutX="20" layoutY="18" radius="8" fill="#09d379"/>
+                <Label layoutX="40" layoutY="9" text="Connected" textFill="WHITE"/>
+            </children>
+        </Pane>
+    </bottom>
+
+</BorderPane>

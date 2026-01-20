@@ -1,0 +1,88 @@
+.Dashboard{
+    -fx-background-color: #f4f4ff;
+}
+
+/* First Segment */
+
+.TextField{
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 1.2em;
+}
+
+.Cards{
+    -fx-background-color: #f4f4ff;
+    -fx-spacing: 15;
+}
+
+.TotalUserCard{
+    -fx-background-color: #4c5d74;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #3c4d64;
+}
+
+.CardsText {
+    -fx-font-size: 1.3em;
+    -fx-fill: #FFFFFF;
+}
+
+.ActiveGigsCard{
+    -fx-background-color: #f95300;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #cd4718;
+}
+
+.OpenDisputesCard{
+    -fx-background-color: #f5004a;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #ce023a;
+}
+
+.TotalVolumeCard{
+    -fx-background-color: #008edc;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-border-color: #035f94;
+}
+
+/* Second Segment */
+.middleHeader{
+    -fx-background-color: #f4f4ff;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+    -fx-spacing: 1em;
+
+}
+
+.ActiveGigHeader{
+    -fx-background-color: #f4f4ff;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+
+}
+.ActiveGigListView{
+    -fx-background-color: #FFFFFF;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+}
+
+.Buttons{
+    -fx-background-color: #FFFFFF;
+    -fx-border-radius: 0;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+    -fx-font-size: 1.2em;
+}
+
+.TableView{
+    -fx-background-color: #f4f4ff;
+    -fx-border-width: 1.5;
+    -fx-border-color: #99a1af;
+}
